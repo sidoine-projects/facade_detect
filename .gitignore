@@ -1,0 +1,8 @@
+__pycache__/
+runs/
+datasets/
+reports/
+power_point/
+.env
+*.pt
+imgs/
