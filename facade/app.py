@@ -47,7 +47,7 @@ def launch(weights=None, device=0, share=False, port=7860):
     with gr.Blocks(title="Facade Damage Detector") as demo:
         gr.Markdown(
             "# 🏚️ Facade Damage Detector\n"
-            "Upload a building photo to detect **algae · crack · peeling · spalling**. "
+            "Upload a building photo to detect **algae · crack · peeling · spalling . Stain**. "
             "For buildings shot from a distance, raise the resolution to 1280 or 1920."
         )
         with gr.Row():
