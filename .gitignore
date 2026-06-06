@@ -6,3 +6,5 @@ power_point/
 .env
 *.pt
 imgs/
+venv/
+images test/
